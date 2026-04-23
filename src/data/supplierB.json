@@ -1,0 +1,17 @@
+[
+  { "hotelId": "b1",  "name": "Holtin",        "price": 5340,  "city": "delhi",     "commissionPct": 20 },
+  { "hotelId": "b2",  "name": "Radison",        "price": 6100,  "city": "delhi",     "commissionPct": 11 },
+  { "hotelId": "b3",  "name": "Taj Palace",     "price": 11000, "city": "delhi",     "commissionPct": 18 },
+  { "hotelId": "b4",  "name": "Lemon Tree",     "price": 2900,  "city": "mumbai",    "commissionPct": 9  },
+  { "hotelId": "b5",  "name": "ITC Grand",      "price": 7200,  "city": "mumbai",    "commissionPct": 14 },
+  { "hotelId": "b6",  "name": "The Oberoi",     "price": 11500, "city": "bangalore", "commissionPct": 17 },
+  { "hotelId": "b7",  "name": "Sheraton",       "price": 9200,  "city": "bangalore", "commissionPct": 15 },
+  { "hotelId": "b8",  "name": "JW Marriott",    "price": 13000, "city": "bangalore", "commissionPct": 19 },
+  { "hotelId": "b9",  "name": "Novotel",        "price": 5800,  "city": "chennai",   "commissionPct": 10 },
+  { "hotelId": "b10", "name": "Four Seasons",   "price": 14500, "city": "chennai",   "commissionPct": 21 },
+  { "hotelId": "b11", "name": "Hyatt Place",    "price": 7800,  "city": "chennai",   "commissionPct": 13 },
+  { "hotelId": "b12", "name": "The Lalit",      "price": 4900,  "city": "kolkata",   "commissionPct": 9  },
+  { "hotelId": "b13", "name": "Vivanta",        "price": 7100,  "city": "kolkata",   "commissionPct": 13 },
+  { "hotelId": "b14", "name": "Crowne Plaza",   "price": 7000,  "city": "hyderabad", "commissionPct": 12 },
+  { "hotelId": "b15", "name": "Trident",        "price": 5500,  "city": "hyderabad", "commissionPct": 11 }
+]
